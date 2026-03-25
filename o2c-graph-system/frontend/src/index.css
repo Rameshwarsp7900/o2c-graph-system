@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Scrollbar ─────────────────────────────────────────────────────────────── */
+.scrollbar-thin { scrollbar-width: thin; scrollbar-color: rgba(100,80,200,0.3) transparent; }
+.scrollbar-thin::-webkit-scrollbar { width: 3px; height: 3px; }
+.scrollbar-thin::-webkit-scrollbar-track { background: transparent; }
+.scrollbar-thin::-webkit-scrollbar-thumb { background: rgba(100,80,200,0.35); border-radius: 2px; }
+
+/* ── Cytoscape: transparent BG so canvas shows through ────────────────────── */
+.cy-container { background: transparent !important; }
+
+/* ── Placeholder color ─────────────────────────────────────────────────────── */
+::placeholder { color: rgba(100,116,139,0.45); }
+textarea::placeholder { color: rgba(100,116,139,0.45); }
+
+/* ── Smooth transitions on interactive elements ────────────────────────────── */
+button { transition: all 0.15s ease; }
+
+/* ── Remove all default outline on focus ───────────────────────────────────── */
+*:focus { outline: none; }
+
+/* ── Custom glow animation for highlighted nodes ────────────────────────────── */
+@keyframes nodeGlow {
+  0%, 100% { box-shadow: 0 0 8px rgba(255,215,0,0.4); }
+  50%       { box-shadow: 0 0 24px rgba(255,215,0,0.9); }
+}
+
+/* ── Pulsing ring for loader ────────────────────────────────────────────────── */
+@keyframes pingCustom {
+  0%    { transform: scale(1);   opacity: 0.6; }
+  75%   { transform: scale(1.8); opacity: 0; }
+  100%  { transform: scale(1.8); opacity: 0; }
+}
+
+/* ── Selection on cytoscape canvas ─────────────────────────────────────────── */
+canvas { outline: none !important; }

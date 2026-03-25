@@ -1,0 +1,34 @@
+# !! NEVER commit .env (contains API keys)
+.env
+backend/.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# DB (regenerated on startup)
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+
+# Raw data (large, excluded from git - user provides their own)
+# data/raw/ is included so system works out of the box
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.log
+
+# IDE
+.vscode/
+.idea/
